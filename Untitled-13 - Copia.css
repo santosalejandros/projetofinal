@@ -1,0 +1,703 @@
+/* ========================================
+   CONFIGURAÇÕES GERAIS
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* ========================================
+   CABEÇALHO
+======================================== */
+
+.topo {
+    height: 58px;
+
+    background-color: #1c1c1c;
+    color: white;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 20px;
+
+    gap: 25px;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+
+    flex: 1;
+}
+
+.pesquisa {
+    display: flex;
+
+    height: 28px;
+}
+
+.pesquisa input {
+    width: 160px;
+
+    border: none;
+    outline: none;
+
+    padding: 6px 10px;
+
+    font-size: 12px;
+}
+
+.pesquisa button {
+    width: 32px;
+
+    border: none;
+
+    background-color: white;
+
+    cursor: pointer;
+}
+
+.icone-menu {
+    font-size: 20px;
+
+    cursor: pointer;
+}
+
+
+/* ========================================
+   MENU
+======================================== */
+
+.menu {
+    background-color: #f3c94f;
+
+    min-height: 34px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 45px;
+}
+
+.menu a {
+    font-size: 12px;
+    font-weight: bold;
+
+    color: #333;
+
+    padding: 9px 10px;
+
+    transition: 0.2s;
+}
+
+.menu a:hover {
+    background-color: #e4b63d;
+}
+
+
+/* ========================================
+   CONTAINER
+======================================== */
+
+.container {
+    max-width: 1050px;
+
+    margin: auto;
+
+    padding: 25px 20px;
+}
+
+
+/* ========================================
+   DESTAQUE
+======================================== */
+
+.destaque {
+    background-color: #64000e;
+
+    color: white;
+
+    display: grid;
+
+    grid-template-columns: 1.4fr 1fr;
+
+    min-height: 300px;
+
+    margin-bottom: 30px;
+}
+
+.destaque img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.texto-destaque {
+    padding: 35px;
+}
+
+.texto-destaque h1 {
+    font-size: 32px;
+
+    margin: 15px 0;
+}
+
+.texto-destaque p {
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+}
+
+
+/* ========================================
+   CATEGORIA
+======================================== */
+
+.categoria {
+    display: inline-block;
+
+    background-color: #f3c94f;
+
+    color: #4d0009;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    padding: 5px 10px;
+}
+
+
+/* ========================================
+   BOTÕES
+======================================== */
+
+.botao {
+    display: inline-block;
+
+    background-color: #7c0011;
+
+    color: white;
+
+    border: none;
+
+    padding: 11px 22px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+.botao:hover {
+    background-color: #a40018;
+}
+
+.verde {
+    background-color: #4c8c24;
+}
+
+.verde:hover {
+    background-color: #39731a;
+}
+
+
+/* ========================================
+   TÍTULOS
+======================================== */
+
+.titulo-secao {
+    color: #65000f;
+
+    font-size: 22px;
+
+    margin-bottom: 15px;
+
+    border-bottom: 4px solid #65000f;
+
+    padding-bottom: 8px;
+}
+
+
+/* ========================================
+   CARDS
+======================================== */
+
+.grid-noticias {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 18px;
+}
+
+.card {
+    background-color: white;
+
+    border: 1px solid #ddd;
+
+    box-shadow:
+        0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 170px;
+
+    object-fit: cover;
+}
+
+.card-conteudo {
+    padding: 16px;
+}
+
+.card h3 {
+    margin: 12px 0;
+
+    color: #5f0010;
+
+    font-size: 18px;
+}
+
+.card p {
+    font-size: 13px;
+
+    line-height: 1.5;
+
+    margin-bottom: 15px;
+}
+
+.card a {
+    color: #6d0012;
+
+    font-weight: bold;
+
+    font-size: 13px;
+}
+
+
+/* ========================================
+   INFORMAÇÕES
+======================================== */
+
+.informacoes {
+    margin-top: 35px;
+}
+
+.informacao-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 15px;
+}
+
+.info-card {
+    background-color: #eee;
+
+    padding: 20px;
+
+    border-left: 5px solid #65000f;
+}
+
+.info-card h3 {
+    margin-bottom: 10px;
+
+    color: #65000f;
+}
+
+.info-card p {
+    font-size: 13px;
+
+    line-height: 1.5;
+}
+
+
+/* ========================================
+   PÁGINA DA NOTÍCIA
+======================================== */
+
+.pagina-noticia {
+    max-width: 800px;
+
+    margin: 30px auto;
+
+    padding: 0 20px;
+}
+
+.noticia {
+    background-color: white;
+
+    padding: 30px;
+
+    box-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.noticia h1 {
+    color: #62000e;
+
+    font-size: 34px;
+
+    margin: 15px 0 25px;
+}
+
+.imagem-noticia {
+    width: 100%;
+
+    max-height: 430px;
+
+    object-fit: cover;
+
+    margin-bottom: 12px;
+}
+
+.data {
+    color: #777;
+
+    font-size: 12px;
+
+    margin-bottom: 25px;
+}
+
+.noticia > p {
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    margin-bottom: 18px;
+}
+
+.noticia h2 {
+    color: #65000f;
+
+    margin-top: 35px;
+
+    margin-bottom: 10px;
+}
+
+
+/* ========================================
+   COMENTÁRIOS
+======================================== */
+
+.comentario {
+    display: flex;
+
+    gap: 15px;
+
+    background-color: #f3f3f3;
+
+    padding: 15px;
+
+    margin-top: 12px;
+
+    border-left: 4px solid #6b0011;
+}
+
+.comentario img {
+    width: 45px;
+    height: 45px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+}
+
+.comentario p {
+    font-size: 13px;
+
+    line-height: 1.5;
+
+    margin-top: 5px;
+}
+
+.novo-comentario {
+    margin-top: 25px;
+
+    padding-top: 20px;
+
+    border-top: 2px solid #ddd;
+}
+
+.novo-comentario h3 {
+    color: #65000f;
+
+    margin-bottom: 12px;
+}
+
+textarea {
+    width: 100%;
+
+    min-height: 100px;
+
+    resize: vertical;
+
+    border: 1px solid #ccc;
+
+    padding: 12px;
+
+    font-family: inherit;
+
+    margin-bottom: 12px;
+
+    outline: none;
+}
+
+textarea:focus {
+    border-color: #65000f;
+}
+
+
+/* ========================================
+   LOGIN / CADASTRO
+======================================== */
+
+.area-login {
+    min-height: 620px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 20px;
+}
+
+.formulario {
+    width: 100%;
+
+    max-width: 390px;
+
+    background-color: #dedede;
+
+    padding: 30px;
+
+    box-shadow:
+        0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.formulario h1 {
+    color: #65000f;
+
+    font-size: 25px;
+
+    text-align: center;
+
+    margin-bottom: 10px;
+}
+
+.formulario > p {
+    text-align: center;
+
+    font-size: 13px;
+
+    color: #555;
+
+    margin-bottom: 25px;
+}
+
+.formulario form {
+    display: flex;
+
+    flex-direction: column;
+}
+
+.formulario label {
+    font-size: 13px;
+
+    font-weight: bold;
+
+    margin-bottom: 5px;
+}
+
+.formulario input {
+    height: 38px;
+
+    border: none;
+
+    background-color: #9eb8c5;
+
+    padding: 0 12px;
+
+    margin-bottom: 17px;
+
+    outline: none;
+}
+
+.formulario input:focus {
+    background-color: #b3cad5;
+
+    box-shadow:
+        0 0 0 2px #6e91a0;
+}
+
+.formulario .botao {
+    margin-top: 5px;
+
+    width: 100%;
+}
+
+.link-form {
+    text-align: center;
+
+    margin-top: 25px;
+
+    font-size: 13px;
+}
+
+.link-form a {
+    color: #65000f;
+
+    font-weight: bold;
+}
+
+
+/* ========================================
+   RODAPÉ
+======================================== */
+
+footer {
+    background-color: #3e0008;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px 15px;
+
+    font-size: 11px;
+
+    margin-top: 30px;
+}
+
+footer p + p {
+    margin-top: 8px;
+}
+
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 750px) {
+
+    .topo {
+        padding: 0 12px;
+
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 15px;
+    }
+
+    .pesquisa input {
+        width: 100px;
+    }
+
+    .menu {
+        gap: 5px;
+
+        flex-wrap: wrap;
+    }
+
+    .menu a {
+        font-size: 10px;
+    }
+
+    .destaque {
+        grid-template-columns: 1fr;
+    }
+
+    .destaque img {
+        height: 220px;
+    }
+
+    .texto-destaque {
+        padding: 25px;
+    }
+
+    .grid-noticias {
+        grid-template-columns: 1fr;
+    }
+
+    .informacao-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .topo {
+        height: auto;
+
+        padding: 12px;
+
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        width: 100%;
+
+        flex: none;
+
+        text-align: center;
+    }
+
+    .pesquisa {
+        flex: 1;
+    }
+
+    .pesquisa input {
+        width: 100%;
+    }
+
+    .pagina-noticia {
+        padding: 0 10px;
+    }
+
+    .noticia {
+        padding: 20px;
+    }
+
+    .noticia h1 {
+        font-size: 25px;
+    }
+
+    .area-login {
+        padding: 25px 15px;
+    }
+
+    .formulario {
+        padding: 22px;
+    }
+
+}
